@@ -1,0 +1,2 @@
+INDEX VERSION 1.131+E:\NewYearResolution\ElectronicStore\.metadata\.plugins\org.eclipse.jdt.core
+1758595020.index
